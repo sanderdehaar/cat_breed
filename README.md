@@ -2,6 +2,8 @@
 
 A machine learning project for training a cat breed classification model using Keras and TensorFlow.
 
+![Application video](cat_application.gif)
+
 ## Requirements
 
 - Python 3.10.11
